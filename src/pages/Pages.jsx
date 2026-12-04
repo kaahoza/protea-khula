@@ -15,6 +15,14 @@ import {
   SectionHeading,
 } from '../components/Sections'
 
+import workConstruct from '../../src/assets/images/03-work-construction.jpg'
+ import workEcommerce from '../../src/assets/images/04-work-ecommerce.jpg'
+ import designStudioWorkspace from '../../src/assets/images/05-design-studio-workspace.jpg'
+// import saLandscape from '../../src/assets/images/06-sa-landscape.jpg'
+import aboutCreativeStudio  from '../../src/assets/images/09-about-creative-studio.jpg'
+
+
+
 // --------------------------------------------------
 // SERVICES PAGE
 // --------------------------------------------------
@@ -147,16 +155,20 @@ export function Work() {
       'Business website',
       'A clean company website concept for a service-based business.',
       'Company profile',
+      <img src={designStudioWorkspace}alt="" className="h-64"/>
     ],
     [
       'Construction website',
       'A project-led layout designed to showcase services and build trust.',
       'Construction',
+      <img src={workConstruct}alt="" className="h-64"/>
+
     ],
     [
       'Online store',
       'A product-focused storefront concept with clear shopping journeys.',
       'E-commerce',
+      <img src={workEcommerce}alt="" className="h-64"/>
     ],
   ]
 
@@ -175,10 +187,8 @@ export function Work() {
               key={title}
               className="overflow-hidden rounded-xl border border-[#e7e8df] bg-white"
             >
-              <Placeholder
-                label={`${tag} demo`}
-                className="h-64"
-              />
+             
+              
 
               <div className="p-6">
                 <div className="eyebrow">
@@ -395,11 +405,12 @@ export function About() {
 
       <section className="section-pad">
         <div className="container-pkd grid items-center gap-12 lg:grid-cols-2">
-          <Placeholder
+          
+          {/* <Placeholder
             label="Brand and creative studio"
             className="h-[390px] rounded-2xl"
-          />
-
+          /> */}
+          <img src={aboutCreativeStudio} alt="Brand and creative studio" />
           <div>
             <SectionHeading
               eyebrow="Our purpose"

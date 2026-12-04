@@ -1,7 +1,8 @@
 import { ArrowRight, ArrowUpRight, Check, Globe2, MousePointer2, ShieldCheck, Sparkles } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { CTA, Placeholder, Process, SectionHeading, ServicesGrid } from '../components/Sections'
-
+import herImg from '../../src/assets/images/01-home-hero-workspace.jpg'
+import responsiveImg from '../../src/assets/images/02-home-design-process.jpg'
 export default function Home() {
   return <>
     <section className="relative overflow-hidden bg-cream">
@@ -21,7 +22,8 @@ export default function Home() {
         </div>
         <div className="relative">
           <div className="absolute -right-5 -top-5 h-32 w-32 rounded-full border border-gold/50"/>
-          <Placeholder label="Responsive business website showcase" className="h-[420px] rounded-tl-[100px] rounded-br-[100px] shadow-2xl"/>
+          <img src={herImg} className="h-[420px] rounded-tl-[100px] rounded-br-[100px] shadow-2xl" />
+          {/* <Placeholder label="Responsive business website showcase" className="h-[420px] rounded-tl-[100px] rounded-br-[100px] shadow-2xl" img/> */}
           <div className="absolute -bottom-7 -left-5 max-w-[245px] rounded-lg bg-white p-5 shadow-xl">
             <div className="flex items-center gap-2 text-gold"><Sparkles size={17}/><span className="text-[10px] font-extrabold uppercase tracking-[.16em]">Digital, made useful</span></div>
             <p className="mt-2 font-heading text-sm font-extrabold leading-6 text-forest">A clearer online presence starts with the right website.</p>
@@ -67,7 +69,8 @@ export default function Home() {
 
     <section className="section-pad bg-cream">
       <div className="container-pkd grid items-center gap-12 lg:grid-cols-2">
-        <Placeholder label="Creative website design process" className="h-[390px] rounded-2xl"/>
+        {/* <Placeholder label="Creative website design process" className="h-[390px] rounded-2xl"/> */}
+        <img src={responsiveImg}alt="Creative website design process" className="h-[390px] rounded-2xl"/>
         <div>
           <SectionHeading eyebrow="Built around your business" title="Not just another template with your logo on it." text="We start by understanding what makes your business different, who you need to reach and what you want people to do when they visit your website."/>
           <ul className="mt-7 space-y-4 text-sm font-semibold text-charcoal">

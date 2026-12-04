@@ -10,7 +10,7 @@ export function SectionHeading({eyebrow, title, text, centered=false}) {
 }
 
 export function Placeholder({label='Website preview', className=''}) {
-  return <div className={`placeholder-visual ${className}`}><span className="placeholder-label">{label} · placeholder image</span></div>
+  return <div className={`placeholder-visual ${className}`}><span className="placeholder-label">{label} </span></div>
 }
 
 const services = [
